@@ -1,0 +1,11 @@
+{
+  "name": "gcash-monitor",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "cd frontend && npm install && npm run build && cd ..",
+    "start": "node backend/index.js"
+  },
+  "engines": {
+    "node": "18.x"
+  }
+}
